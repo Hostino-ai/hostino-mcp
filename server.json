@@ -3,8 +3,24 @@
   "name": "io.github.Hostino-ai/hostino",
   "title": "Hostino",
   "description": "Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, invoices and tickets.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.hostino.ai/mcp",
+  "icons": [
+    {
+      "src": "https://www.hostino.ai/favicon_io/android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.hostino.ai/favicon_io/android-chrome-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Hostino-ai/hostino-mcp",
     "source": "github"
