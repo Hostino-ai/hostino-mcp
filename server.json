@@ -1,5 +1,5 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Hostino-ai/hostino",
   "title": "Hostino",
   "description": "Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, invoices and tickets.",
