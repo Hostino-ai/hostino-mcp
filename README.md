@@ -16,6 +16,8 @@ https://mcp.hostino.ai/mcp
 
 > Status: **public preview**. Tools are added often; this repository follows what is live.
 
+Listed in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Hostino-ai/hostino) as `io.github.Hostino-ai/hostino`.
+
 [فارسی](README.fa.md) · [Website](https://www.hostino.ai/mcp) · [Docs](https://docs.hostino.ai/en/ai-mcp/) · [Tools](TOOLS.md) · [Permissions](docs/permissions.md)
 
 ## Connect
