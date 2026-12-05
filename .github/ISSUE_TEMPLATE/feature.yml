@@ -1,0 +1,8 @@
+name: Tool or feature request
+description: Something you want your AI tool to be able to do on Hostino
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes: { label: What should be possible?, description: "Describe the task in plain words, e.g. 'restore yesterday's backup of my site'." }
+    validations: { required: true }

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help with my account or service
+    url: https://panel.hostino.ai/?view=support
+    about: Open a ticket in the Hostino panel.
+  - name: Report a security vulnerability
+    url: https://github.com/Hostino-ai/.github/blob/main/SECURITY.md
+    about: Please report privately, not in a public issue.

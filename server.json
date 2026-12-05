@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.Hostino-ai/hostino",
+  "title": "Hostino",
+  "description": "Manage Hostino hosting, domains, DNS, SSL, WordPress, Node.js deploys, GPU, invoices and tickets.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.hostino.ai/mcp",
+  "repository": {
+    "url": "https://github.com/Hostino-ai/hostino-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.hostino.ai/mcp"
+    }
+  ]
+}
